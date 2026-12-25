@@ -1,6 +1,6 @@
 # ruff check
 
-> An extremely fast Python linter. `check` is the default command - it can be omitted everywhere.
+> An extremely fast Python linter.
 > If no files or directories are specified, the current working directory is used by default.
 > More information: <https://docs.astral.sh/ruff/linter/>.
 
@@ -16,7 +16,7 @@
 
 `ruff check --watch`
 
-- Only enable the specified rules (or all rules), ignoring the configuration file:
+- Override the configured rule selection with specific rules or `ALL`:
 
 `ruff check --select {{ALL|rule_code1,rule_code2,...}}`
 
